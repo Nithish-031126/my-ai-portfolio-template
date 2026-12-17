@@ -1,0 +1,14 @@
+From: billing@brightwave-tech.com
+To: arjun.kumar@example.com
+Subject: Invoice #BW-2026-101 for December
+
+Hi Arjun Kumar,
+
+Please find your invoice from Brightwave Technologies Pvt Ltd.
+
+Description: Cloud hosting - December 2026
+Billing Amount: Rs. 24,500.00
+Due Date: 31 December 2026
+
+Regards,
+Accounts Team, Brightwave Technologies

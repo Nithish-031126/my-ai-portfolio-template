@@ -1,0 +1,13 @@
+From: finance@sunrise-logistics.co.in
+To: divya.nair@example.com
+Subject: Freight invoice SL-33021
+
+Dear Divya Nair,
+
+Sunrise Logistics Pvt Ltd has generated an invoice for your shipment (Chennai to Bengaluru).
+
+Freight charges: Rs. 9,200
+GST (18%): Rs. 1,656
+Total payable: Rs. 10,856
+
+Sunrise Logistics Accounts

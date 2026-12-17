@@ -1,0 +1,13 @@
+From: billing@pixelcraft-studio.com
+To: karthik.raj@example.com
+Subject: Invoice PC-2026-77 - Website redesign
+
+Hi Karthik Raj,
+
+Invoice from PixelCraft Studio for the website redesign project.
+
+Amount billed: Rs. 65,000.00
+Payment terms: 50% advance, balance on delivery.
+
+Cheers,
+PixelCraft Studio

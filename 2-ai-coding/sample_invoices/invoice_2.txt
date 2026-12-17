@@ -1,0 +1,14 @@
+From: invoices@greenleaf-foods.in
+To: priya.sharma@example.com
+Subject: Your Greenleaf Foods invoice INV-8842
+
+Dear Priya Sharma,
+
+Thank you for your order. Invoice summary:
+Company: Greenleaf Foods Ltd
+Items: Organic produce (bulk) x 40
+Total Amount Due: Rs. 18,750.50
+Payment within 15 days.
+
+Thanks,
+Greenleaf Foods Billing

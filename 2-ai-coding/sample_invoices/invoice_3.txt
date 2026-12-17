@@ -1,0 +1,13 @@
+From: accounts@nexgen-solutions.com
+To: rahul.menon@example.com
+Subject: Invoice NGS/12/0457
+
+Hello Rahul Menon,
+
+Attached is the invoice for software consulting services rendered by NexGen Solutions.
+
+Billing amount: $1,250.00 USD
+Invoice date: 10 Dec 2026
+
+Best,
+NexGen Solutions Finance
