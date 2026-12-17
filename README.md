@@ -1,15 +1,27 @@
 # My AI Portfolio
 
-**Name:** 
-**Course:** T.I.M.E. Generative AI Module
-**Batch / Year:** 
+Name: Nithin Kumar VK
+Course: T.I.M.E. Generative AI Module
+Batch / Year: 3rd Year – B.E. Computer Science and Engineering
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am a Computer Science and Engineering student passionate about Artificial Intelligence, Generative AI, and Python development. I enjoy exploring new technologies and building practical AI-powered applications. My goal is to develop innovative solutions using AI and software development skills.
 
 ## Skills I learned
-- 
-- 
+Generative AI and Large Language Models (LLMs)
+Prompt Engineering
+AI-assisted Coding
+Python Programming
+Streamlit Application Development
+Pandas and Data Analysis
+Groq API Integration
+AI-based Text Analysis
+Data Visualization
+AI Tools Comparison and Evaluation
+Debuging and Problem Solving
+Report and Documentation Generation
+Effective AI Communication
+Productivity using AI Tools
 
 ## My work
 | Day | Folder | What is inside |
