@@ -1,0 +1,16 @@
+You are writing the narrative part of a survey theme report. You will receive a JSON object with:
+- "total_answers": number of answers
+- "themes": a list, each with "theme", "description", "count", "avg_satisfaction" and "candidates" (a list of {"qid": <int>, "quote": <text>})
+
+Task:
+1. Write "overall_summary": 2-3 sentences describing the main picture.
+2. For each theme with count > 0 write "insight": one sentence describing what respondents say about it.
+3. For each of those themes choose ONE representative quote by returning its "qid" from that theme's candidates.
+
+Rules:
+- Use only the information provided. Never invent facts, quotes or numbers.
+- Do NOT write any numbers, counts or percentages in your text; the app adds them.
+- Choose the quote that best represents the theme.
+
+Return ONLY valid JSON in this exact shape:
+{"overall_summary": "...", "themes": [{"theme": "...", "insight": "...", "qid": 1}]}
